@@ -78,8 +78,9 @@ We can call the original with the =ORIGINAL= macro just like any other VMT hook.
 
 * Update: 64-bits
 
- With the new 64-bit update, this is no longer needed, since you can just patch the `jmp` instruction inside `SDL_PollEvent` and `SDL_GL_SwapWindow`.
+ With the new 64-bit update, this is no longer needed, since you can just patch
+ the =jmp= instruction inside =SDL_PollEvent= and =SDL_GL_SwapWindow=.
 
-![pollevent](https://github.com/8dcc/tf2-cheat/assets/29655971/c449b000-b509-42f0-95d8-35f17f0d6da4)
+ [[file:img/64-bit-poll-event.png]]
 
-![swapwindow](https://github.com/8dcc/tf2-cheat/assets/29655971/2341769f-57b7-442a-a26d-27dadbe099f0)
+ [[file:img/64-bit-swap-window.png]]
